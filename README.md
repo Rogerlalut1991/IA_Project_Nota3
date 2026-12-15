@@ -30,4 +30,20 @@ Mantén el código simple y fácil de entender.
 7 - Codigo ya generado por COPILOT
 <img width="921" height="464" alt="image" src="https://github.com/user-attachments/assets/e519f21a-13da-479c-b534-584115f7ed43" />
 
+8 - Se ejecuta git add .
+<img width="921" height="459" alt="image" src="https://github.com/user-attachments/assets/e71e99b2-7c4c-4c7a-8d09-826178f10c74" />
+
+9 - Se ejecuta el primer commit
+<img width="921" height="460" alt="image" src="https://github.com/user-attachments/assets/c9cdee95-f009-45c8-9ad4-ebc35770964a" />
+
+
+10 - Se agrega al archivo de origen
+<img width="921" height="449" alt="image" src="https://github.com/user-attachments/assets/d276b31d-c39a-42c9-ba0b-e2ea368efd37" />
+
+
+11 - Se realiza Push
+<img width="921" height="452" alt="image" src="https://github.com/user-attachments/assets/3fc875af-5a63-4e50-b155-c366ba5a4e45" />
+
+12 - Repo subido a GITHUB
+<img width="921" height="412" alt="image" src="https://github.com/user-attachments/assets/11a6b339-e949-4f3a-ae8b-95a0e8e48f28" />
 
